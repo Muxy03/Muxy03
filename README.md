@@ -19,6 +19,10 @@ turning ideas into practical tools.
 | [pruning-slides](https://github.com/Muxy03/pruning-slides) | CLI tool for removing intermediate slides from PDF decks |
 | [esci-con-me](https://github.com/Muxy03/esci-con-me) | A small web project built with Svelte |
 
+### LeetCode
+
+[![LeetCode Stats](https://leetcard.jacoblin.cool/Muxy03?theme=dark&font=Karma)](https://leetcode.com/u/Muxy03/)
+
 ### Currently
 
 Learning, experimenting, and shipping small projects. Always happy to talk
